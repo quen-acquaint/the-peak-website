@@ -7,7 +7,7 @@
 ## Key Pages
 - [Home](https://thepeakhkcafe.com.au/): Overview, signature dishes, hours, location.
 - [Menu](https://thepeakhkcafe.com.au/menu.html): Full menu with AUD prices.
-- [Deals](https://thepeakhkcafe.com.au/deals.html): Lunch deal 11:30am to 2:30pm, afternoon tea sets 2:30pm to 5:30pm.
+- [Deals](https://thepeakhkcafe.com.au/menu.html#deals): Lunch deal 11:30am to 2:30pm, afternoon tea sets 2:30pm to 5:30pm.
 - [Visit](https://thepeakhkcafe.com.au/visit.html): Address, hours, phone, map.
 - [Cha chaan teng](https://thepeakhkcafe.com.au/about.html): What a cha chaan teng is, and what to order first.
 - [What is a Cha Chaan Teng?](https://thepeakhkcafe.com.au/cha-chaan-teng-sydney.html): Guide to HK tea-cafe culture.

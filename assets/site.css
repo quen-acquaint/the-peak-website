@@ -283,3 +283,5 @@ section{padding:88px 0}
 .top nav a{display:inline-flex;align-items:center;min-height:44px}
 .top .btn{min-height:44px}
 .breadcrumb a{padding:14px 0}
+.deal{scroll-margin-top:150px}
+.panel .deal .pad .zh{font-size:21px}.panel .deal .pad .en,.panel .deal .pad .pr{font-size:17px}

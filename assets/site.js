@@ -3,12 +3,14 @@
 function tab(){
   var box=document.querySelector('.panels');if(!box)return;
   box.classList.add('js');
-  var id=(location.hash||'').slice(1),on=id&&document.getElementById(id);
-  if(!on||!on.classList.contains('panel')){on=box.querySelector('.panel');id=on.id;}
+  // A link can point at a section (menu.html#rice) or at something inside one (menu.html#lunch).
+  var id=(location.hash||'').slice(1),el=id&&document.getElementById(id),on=el&&el.closest('.panel');
+  if(!on||!box.contains(on)){on=box.querySelector('.panel[data-first]')||box.querySelector('.panel');el=null;}
   box.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p===on);});
   document.querySelectorAll('#tabs a').forEach(function(a){
-    if(a.getAttribute('href')==='#'+id)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');
+    if(a.getAttribute('href')==='#'+on.id)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');
   });
+  if(el&&el!==on)el.scrollIntoView();
 }
 function init(){
   try{
