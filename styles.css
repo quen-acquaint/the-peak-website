@@ -51,12 +51,12 @@
     --white: #F4EDDF;
     --border-color: rgba(34, 22, 16, 0.08);
 
-    /* Typography — brand: Cormorant Garamond + Noto Serif TC + Instrument Sans */
-    --font-display: 'Cormorant Garamond', Georgia, serif;
-    --font-chinese: 'Noto Serif TC', serif;
-    --font-body-new: 'Instrument Sans', system-ui, sans-serif;
-    --font-heading: 'Cormorant Garamond', Georgia, serif;
-    --font-body: 'Instrument Sans', system-ui, sans-serif;
+    /* Typography — brand: Cormorant Garamond + Noto Serif TC + Instrument Sans (loaded via next/font) */
+    --font-display: var(--font-cormorant), 'Cormorant Garamond', Georgia, serif;
+    --font-chinese: var(--font-noto-tc), 'Noto Serif TC', serif;
+    --font-body-new: var(--font-instrument), 'Instrument Sans', system-ui, sans-serif;
+    --font-heading: var(--font-cormorant), 'Cormorant Garamond', Georgia, serif;
+    --font-body: var(--font-instrument), 'Instrument Sans', system-ui, sans-serif;
 
     /* Spacing */
     --section-padding: 100px 0;
