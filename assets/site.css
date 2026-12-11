@@ -286,3 +286,4 @@ section{padding:88px 0}
 .deal{scroll-margin-top:150px}
 .panel .deal .pad .zh{font-size:21px}.panel .deal .pad .en,.panel .deal .pad .pr{font-size:17px}
 .sig img.ph{display:block;width:100%;height:auto;padding:0;object-fit:cover}
+.chit li.nopr a{grid-column:1 / -1}
