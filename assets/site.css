@@ -287,3 +287,19 @@ section{padding:88px 0}
 .panel .deal .pad .zh{font-size:21px}.panel .deal .pad .en,.panel .deal .pad .pr{font-size:17px}
 .sig img.ph{display:block;width:100%;height:auto;padding:0;object-fit:cover}
 .chit li.nopr a{grid-column:1 / -1}
+
+/* arrows on every call to action in the today strip, the deal cards and the press clips */
+.chit li a .en::after,.go::after{content:"\2192";display:inline-block;margin-left:.45em;color:var(--red);transition:transform .15s}
+.chit li a:hover .en::after,a:hover .go::after{transform:translateX(4px)}
+.inpress{border-bottom:2px solid var(--red)}
+.clips{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--paper);border:2.5px solid var(--red)}
+.clips li{border-left:1.5px solid var(--red)}
+.clips li:first-child{border-left:0}
+.clips a{display:flex;flex-direction:column;gap:12px;height:100%;padding:22px 22px 20px;text-decoration:none}
+.clips .label{color:var(--red)}
+.clips .what{font:600 21px/1.3 var(--sans);font-stretch:90%}
+.clips .what .zh{font-weight:900}
+.clips .go{margin-top:auto;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.clips a:hover{background:var(--cream)}
+@media (max-width:860px){.clips{grid-template-columns:1fr}.clips li{border-left:0;border-top:1.5px solid var(--red)}.clips li:first-child{border-top:0}}
+@media (prefers-reduced-motion:reduce){.chit li a .en::after,.go::after{transition:none}}
